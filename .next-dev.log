@@ -1,0 +1,14 @@
+ WARN  Unsupported engine: wanted: {"node":">=24.13.0"} (current: {"node":"v24.11.1","pnpm":"10.11.0"})
+
+> kilicasa-recruiting-template@0.1.0 dev C:\Users\Ben\Downloads\Test a Rendre YrosSO-main\YrosSO-main
+> next dev
+
+   ▲ Next.js 15.5.18
+   - Local:        http://localhost:3000
+   - Network:      http://172.31.0.1:3000
+
+ ✓ Starting...
+ ✓ Ready in 2.8s
+ ○ Compiling /dashboard ...
+ ✓ Compiled /dashboard in 4.1s (538 modules)
+ GET /dashboard 200 in 4917ms
